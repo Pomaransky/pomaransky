@@ -19,7 +19,7 @@ export function AboutMe() {
           </div>
           <div className="text-center md:text-left">
             <h3 className="text-2xl font-semibold">Arkadiusz Pomarański</h3>
-            <p className="text-secondary">Front-End Developer</p>
+            <p className="text-secondary">Software Engineer</p>
             <p className="mt-4 text-foreground/80">
               {t.rich("description", {
                 pulsar: (chunks) => (

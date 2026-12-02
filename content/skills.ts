@@ -11,7 +11,7 @@ export const skillsContent: SkillCategory[] = [
   {
     sectionTitle: "Skills.frameworksAndLibraries",
     skills: [
-      { name: "Angular 14-22", featured: true },
+      { name: "Angular (v14-v22)", featured: true },
       { name: "React", featured: true },
       { name: "Next.js" , featured: true},
       { name: "NgRx (including SignalStore)" , featured: true},
@@ -27,6 +27,7 @@ export const skillsContent: SkillCategory[] = [
       { name: "Redux Toolkit" },
       { name: "Zustand" },
       { name: "React Native" },
+      { name: "Strapi 5" },
     ],
   },
   {
@@ -45,16 +46,18 @@ export const skillsContent: SkillCategory[] = [
     skills: [
       { name: "Unit Testing (Jasmine, Karma)" },
       { name: "Git", featured: true },
-      { name: "NPM" },
+      { name: "npm" },
+      { name: "yarn" },
+      { name: "CI/CD (Jenkins)" },
       { name: "Node.js" },
       { name: "Angular CLI" },
       { name: "Figma" },
       { name: "JIRA" },
       { name: "Confluence" },
       { name: "Cursor AI" },
-      { name: "REST API / JSON" , featured: true},
+      { name: "REST API" , featured: true},
       { name: "Claude Code", featured: true },
-      { name: "Swagger" },
+      { name: "Open API (Swagger)" },
       { name: "GraphQL" },
       { name: "GitHub" },
       { name: "Bitbucket" },
@@ -71,19 +74,16 @@ export const skillsContent: SkillCategory[] = [
       { name: "Code Review" },
       { key: "Skills.wcagAccessibility", featured: true },
       { name: "Agile (Scrum/Kanban)" },
-      { name: "Clean Code" },
-      { name: "DRY"},
-      { name: "SOLID"},
-      { name: "KISS"},
+      { name: "Clean Code (DRY, SOLID, KISS)" },
     ],
   },
   {
     sectionTitle: "Skills.softSkills",
     skills: [
-      { key: "Skills.goodCommunication", featured: true },
-      { key: "Skills.teamCollaboration", featured: true },
-      { key: "Skills.problemSolving" },
-      { key: "Skills.workIndependently" },
+      { key: "Skills.crossFunctionalCollaboration", featured: true },
+      { key: "Skills.ownership", featured: true },
+      { key: "Skills.analyticalProblemSolving" },
+      { key: "Skills.stakeholderCommunication" }
     ],
   },
   {

@@ -10,7 +10,7 @@
   },
   "AboutMe": {
     "sectionTitle": "About Me",
-    "description": "Front-End Developer with 5+ years of experience building enterprise SPAs in Angular and React. Up to date with modern Angular (Signals, standalone components, zoneless change detection, Resource API) and experienced in microfrontend architecture. Quick to adapt to new codebases, I enjoy learning new technologies and patterns. In my spare time, I develop <pulsar>Pulsar</pulsar>, a side project built with Angular 22 and NgRx SignalStore."
+    "description": "Software Engineer with 5+ years of experience building scalable enterprise SPAs in Angular and React. Up to date with modern Angular (Signals, Standalone Components, Zoneless, Signal Forms) and experienced in micro-frontend architecture. Quick to adapt to new codebases and passionate about clean architecture and modern web technologies. Outside of work, a husband and father of two."
   },
   "Skills": {
     "sectionTitle": "My Skills",
@@ -19,12 +19,12 @@
     "languagesAndStyling": "Languages & Styling",
     "toolsAndWorkflow": "Tools & Workflow",
     "practices": "Practices",
-    "softSkills": "Soft Skills",
+    "softSkills": "Collaboration & Mindset",
     "wcagAccessibility": "WCAG Accessibility",
-    "goodCommunication": "Good communication skills",
-    "teamCollaboration": "Team collaboration",
-    "problemSolving": "Problem solving",
-    "workIndependently": "Ability to work independently",
+    "crossFunctionalCollaboration": "Cross-functional Collaboration",
+    "ownership": "Ownership & Autonomy",
+    "analyticalProblemSolving": "Analytical Problem Solving",
+    "stakeholderCommunication": "Stakeholder Communication",
     "languages": "Languages",
     "polish": "Polish: Native",
     "english": "English: B2"
@@ -42,7 +42,7 @@
       "organization": "John Paul II Catholic University of Lublin"
     },
     "embiq": {
-      "title": "Front-End Developer",
+      "title": "Frontend Developer",
       "organization": "EMBIQ Sp. z o.o."
     },
     "availableForWork": {
